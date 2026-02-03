@@ -1,0 +1,317 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:02.63,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.47,0:00:16.97,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:55.89,0:00:57.93,Default,,0,0,0,,[thunder rolling]
+Dialogue: 0,0:01:00.98,0:01:03.36,Default,,0,0,0,,{\i1}(male narrator){\i0}
+Dialogue: 0,0:01:03.40,0:01:05.19,Default,,0,0,0,,That's what ain't good
+Dialogue: 0,0:01:05.23,0:01:06.77,Default,,0,0,0,,Havin' to keep goin'
+Dialogue: 0,0:01:06.82,0:01:08.15,Default,,0,0,0,,for more of that stuff.
+Dialogue: 0,0:01:08.19,0:01:10.23,Default,,0,0,0,,You're right, Teddy. I can't.
+Dialogue: 0,0:01:10.28,0:01:14.24,Default,,0,0,0,,'I'll have to find a way to get
+Dialogue: 0,0:01:14.28,0:01:18.62,Default,,0,0,0,,I think our Mr. Hagen
+Dialogue: 0,0:01:18.66,0:01:21.08,Default,,0,0,0,,{\i1}I want him dealt with. {\i0}
+Dialogue: 0,0:01:21.12,0:01:22.62,Default,,0,0,0,,(Matt)
+Dialogue: 0,0:01:22.67,0:01:25.17,Default,,0,0,0,,Sweet dreams, slime ball.
+Dialogue: 0,0:01:26.38,0:01:27.88,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:01:27.92,0:01:30.38,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:01:30.42,0:01:32.71,Default,,0,0,0,,in attempt
+Dialogue: 0,0:01:33.47,0:01:35.56,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:43.60,0:01:45.31,Default,,0,0,0,,[camera clicks]
+Dialogue: 0,0:01:53.32,0:01:54.53,Default,,0,0,0,,[door slams]
+Dialogue: 0,0:01:57.62,0:01:59.79,Default,,0,0,0,,(male reporter)
+Dialogue: 0,0:01:59.83,0:02:01.46,Default,,0,0,0,,How do you respond
+Dialogue: 0,0:02:01.50,0:02:03.75,Default,,0,0,0,,that you assaulted Lucius Fox?
+Dialogue: 0,0:02:03.79,0:02:05.71,Default,,0,0,0,,No comment.
+Dialogue: 0,0:02:05.75,0:02:07.17,Default,,0,0,0,,Let us through, please.
+Dialogue: 0,0:02:07.21,0:02:09.30,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:02:11.47,0:02:13.06,Default,,0,0,0,,(female reporter)
+Dialogue: 0,0:02:13.09,0:02:15.09,Default,,0,0,0,,Over here. Over here.
+Dialogue: 0,0:02:15.14,0:02:17.39,Default,,0,0,0,,Mr. Wayne, could you
+Dialogue: 0,0:02:18.81,0:02:20.60,Default,,0,0,0,,[tires screeches]
+Dialogue: 0,0:02:20.64,0:02:24.56,Default,,0,0,0,,Imagine, Lucius Fox
+Dialogue: 0,0:02:24.60,0:02:28.27,Default,,0,0,0,,And he's been with you,
+Dialogue: 0,0:02:28.32,0:02:32.03,Default,,0,0,0,,Then, whoever impersonated you
+Dialogue: 0,0:02:32.07,0:02:33.86,Default,,0,0,0,,Whoever is right.
+Dialogue: 0,0:02:33.90,0:02:35.57,Default,,0,0,0,,Bell said he didn't know.
+Dialogue: 0,0:02:35.61,0:02:36.90,Default,,0,0,0,,He had to be lying.
+Dialogue: 0,0:02:36.95,0:02:39.33,Default,,0,0,0,,But I know
+Dialogue: 0,0:02:42.33,0:02:44.42,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:50.42,0:02:51.96,Default,,0,0,0,,(Matt)
+Dialogue: 0,0:02:52.01,0:02:54.47,Default,,0,0,0,,I want all these stuff
+Dialogue: 0,0:02:54.51,0:02:55.72,Default,,0,0,0,,Oh, Matt, come on.
+Dialogue: 0,0:02:55.76,0:02:57.18,Default,,0,0,0,,Y-you don't have to do this.
+Dialogue: 0,0:02:57.22,0:02:58.72,Default,,0,0,0,,You made a comeback before.
+Dialogue: 0,0:02:58.76,0:03:01.14,Default,,0,0,0,,You can do it again.
+Dialogue: 0,0:03:01.18,0:03:03.52,Default,,0,0,0,,Comeback? Comeback?
+Dialogue: 0,0:03:03.56,0:03:04.94,Default,,0,0,0,,From this?
+Dialogue: 0,0:03:04.98,0:03:07.98,Default,,0,0,0,,Face it, Teddy.
+Dialogue: 0,0:03:08.02,0:03:11.19,Default,,0,0,0,,This time for good.
+Dialogue: 0,0:03:12.40,0:03:14.15,Default,,0,0,0,,(Germs)
+Dialogue: 0,0:03:14.19,0:03:16.36,Default,,0,0,0,,'Bell hasn't cracked so far. '
+Dialogue: 0,0:03:16.40,0:03:17.78,Default,,0,0,0,,Good, well, I'm afraid
+Dialogue: 0,0:03:17.82,0:03:19.86,Default,,0,0,0,,we still have quite a mess
+Dialogue: 0,0:03:19.91,0:03:22.37,Default,,0,0,0,,(Daggett)
+Dialogue: 0,0:03:22.41,0:03:24.20,Default,,0,0,0,,of Wayne Enterprises.
+Dialogue: 0,0:03:30.38,0:03:32.76,Default,,0,0,0,,(Daggett)
+Dialogue: 0,0:03:32.80,0:03:34.22,Default,,0,0,0,,a distribution network.
+Dialogue: 0,0:03:34.26,0:03:36.93,Default,,0,0,0,,It would take me years
+Dialogue: 0,0:03:36.97,0:03:39.68,Default,,0,0,0,,Till then, my takeover plan
+Dialogue: 0,0:03:39.72,0:03:42.01,Default,,0,0,0,,will have to be revised
+Dialogue: 0,0:03:42.06,0:03:45.02,Default,,0,0,0,,now that our actor-friend Hagen
+Dialogue: 0,0:03:45.06,0:03:47.65,Default,,0,0,0,,is no longer available to us.
+Dialogue: 0,0:03:49.60,0:03:53.15,Default,,0,0,0,,Okay, Mr. Daggett, who do you
+Dialogue: 0,0:03:54.44,0:03:55.90,Default,,0,0,0,,I want everything wrapped up
+Dialogue: 0,0:03:55.94,0:03:57.48,Default,,0,0,0,,I tape that show tonight.
+Dialogue: 0,0:03:57.53,0:03:59.99,Default,,0,0,0,,We're going to settle
+Dialogue: 0,0:04:00.03,0:04:02.03,Default,,0,0,0,,But, huh, but, Mr. Daggett
+Dialogue: 0,0:04:02.08,0:04:03.33,Default,,0,0,0,,he's in a hospital.
+Dialogue: 0,0:04:03.37,0:04:05.41,Default,,0,0,0,,All those sick people.
+Dialogue: 0,0:04:10.29,0:04:13.17,Default,,0,0,0,,[nervous chuckle]
+Dialogue: 0,0:04:14.96,0:04:17.67,Default,,0,0,0,,But, Matt, you thought
+Dialogue: 0,0:04:17.72,0:04:19.93,Default,,0,0,0,,once before,
+Dialogue: 0,0:04:19.97,0:04:21.93,Default,,0,0,0,,You know, w-when you
+Dialogue: 0,0:04:21.97,0:04:24.01,Default,,0,0,0,,Of course I thought it was over.
+Dialogue: 0,0:04:24.06,0:04:27.86,Default,,0,0,0,,I figured I was lucky
+Dialogue: 0,0:04:27.89,0:04:30.35,Default,,0,0,0,,{\i1}Just like I thought I was{\i0}
+Dialogue: 0,0:04:30.40,0:04:31.90,Default,,0,0,0,,{\i1}at that clinic of his. {\i0}
+Dialogue: 0,0:04:31.94,0:04:34.73,Default,,0,0,0,,{\i1}Asking me to be his first{\i0}
+Dialogue: 0,0:04:34.78,0:04:36.49,Default,,0,0,0,,{\i1}How could I say no?{\i0}
+Dialogue: 0,0:04:36.53,0:04:39.58,Default,,0,0,0,,{\i1}He told me his Renuyu formula{\i0}
+Dialogue: 0,0:04:39.61,0:04:42.53,Default,,0,0,0,,{\i1}what plastic surgery would take{\i0}
+Dialogue: 0,0:04:50.25,0:04:51.79,Default,,0,0,0,,It wasn't so bad.
+Dialogue: 0,0:04:51.83,0:04:53.50,Default,,0,0,0,,Except for all those jobs
+Dialogue: 0,0:04:53.54,0:04:55.58,Default,,0,0,0,,you had to do for him in return.
+Dialogue: 0,0:04:57.09,0:04:58.30,Default,,0,0,0,,Uh, hey, it worked!
+Dialogue: 0,0:04:58.34,0:04:59.88,Default,,0,0,0,,I mean, you had
+Dialogue: 0,0:04:59.93,0:05:02.02,Default,,0,0,0,,after the accident.
+Dialogue: 0,0:05:04.10,0:05:05.35,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:05:05.39,0:05:07.81,Default,,0,0,0,,Some of the best parts
+Dialogue: 0,0:05:11.35,0:05:12.89,Default,,0,0,0,,Matt!
+Dialogue: 0,0:05:12.94,0:05:14.40,Default,,0,0,0,,You're changin'!
+Dialogue: 0,0:05:14.44,0:05:16.32,Default,,0,0,0,,And you didn't use
+Dialogue: 0,0:05:16.36,0:05:18.36,Default,,0,0,0,,'You didn't even try. '
+Dialogue: 0,0:05:18.40,0:05:22.53,Default,,0,0,0,,'You did it automatically, like,
+Dialogue: 0,0:05:22.57,0:05:24.16,Default,,0,0,0,,Unbelievable.
+Dialogue: 0,0:05:24.20,0:05:26.16,Default,,0,0,0,,You know what
+Dialogue: 0,0:05:26.20,0:05:28.20,Default,,0,0,0,,It doesn't have to be over.
+Dialogue: 0,0:05:28.25,0:05:31.17,Default,,0,0,0,,You can go on.
+Dialogue: 0,0:05:39.97,0:05:44.72,Default,,0,0,0,,Wow! You can even form clothes
+Dialogue: 0,0:05:44.76,0:05:47.22,Default,,0,0,0,,But how?
+Dialogue: 0,0:05:47.26,0:05:50.10,Default,,0,0,0,,The formula must have soaked
+Dialogue: 0,0:05:55.81,0:05:58.60,Default,,0,0,0,,It's, it's some kind
+Dialogue: 0,0:06:01.82,0:06:03.53,Default,,0,0,0,,What, what are you doing?
+Dialogue: 0,0:06:03.57,0:06:05.99,Default,,0,0,0,,No! No!
+Dialogue: 0,0:06:06.03,0:06:07.91,Default,,0,0,0,,You broke my concentration.
+Dialogue: 0,0:06:07.95,0:06:10.20,Default,,0,0,0,,It won't work.
+Dialogue: 0,0:06:10.25,0:06:12.54,Default,,0,0,0,,It's like tensing a muscle.
+Dialogue: 0,0:06:12.58,0:06:15.21,Default,,0,0,0,,I can't keep it up for long!
+Dialogue: 0,0:06:15.25,0:06:18.59,Default,,0,0,0,,My career, life, it is gone!
+Dialogue: 0,0:06:18.63,0:06:21.09,Default,,0,0,0,,And I can never get it back.
+Dialogue: 0,0:06:21.13,0:06:23.09,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:06:24.09,0:06:26.13,Default,,0,0,0,,I'm not an actor anymore.
+Dialogue: 0,0:06:26.18,0:06:28.64,Default,,0,0,0,,I'm not even... a man.
+Dialogue: 0,0:06:28.68,0:06:30.81,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:06:33.43,0:06:35.35,Default,,0,0,0,,(Matt)
+Dialogue: 0,0:06:36.27,0:06:37.65,Default,,0,0,0,,The hospital?
+Dialogue: 0,0:06:37.69,0:06:39.53,Default,,0,0,0,,Sooner or later,
+Dialogue: 0,0:06:39.57,0:06:40.99,Default,,0,0,0,,to finish off Fox.
+Dialogue: 0,0:06:41.03,0:06:45.03,Default,,0,0,0,,Once I know who it is,
+Dialogue: 0,0:06:45.07,0:06:47.78,Default,,0,0,0,,And if Daggett thinks
+Dialogue: 0,0:06:47.82,0:06:51.12,Default,,0,0,0,,I can walk right up
+Dialogue: 0,0:06:54.75,0:06:57.04,Default,,0,0,0,,Goodbye, Mr. Daggett.
+Dialogue: 0,0:06:57.88,0:06:59.97,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:07:03.17,0:07:04.67,Default,,0,0,0,,[door opens]
+Dialogue: 0,0:07:11.27,0:07:14.56,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:07:27.28,0:07:28.53,Default,,0,0,0,,whoosh
+Dialogue: 0,0:07:35.33,0:07:37.08,Default,,0,0,0,,Uh-oh-ho!
+Dialogue: 0,0:07:42.88,0:07:44.22,Default,,0,0,0,,Hey!
+Dialogue: 0,0:07:50.43,0:07:51.81,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:08:04.03,0:08:05.57,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:08:05.61,0:08:07.95,Default,,0,0,0,,Let me out of here. Please.
+Dialogue: 0,0:08:07.99,0:08:10.28,Default,,0,0,0,,All these viruses and
+Dialogue: 0,0:08:10.32,0:08:12.24,Default,,0,0,0,,I could be infected.
+Dialogue: 0,0:08:12.28,0:08:14.16,Default,,0,0,0,,I know.
+Dialogue: 0,0:08:15.70,0:08:19.79,Default,,0,0,0,,Now, the man who
+Dialogue: 0,0:08:19.83,0:08:21.42,Default,,0,0,0,,I want his name.
+Dialogue: 0,0:08:21.46,0:08:24.67,Default,,0,0,0,,I, uh, I-I don't know
+Dialogue: 0,0:08:27.34,0:08:30.34,Default,,0,0,0,,Hmm, crimson fever.
+Dialogue: 0,0:08:30.39,0:08:32.18,Default,,0,0,0,,Lousy way to go.
+Dialogue: 0,0:08:32.22,0:08:33.93,Default,,0,0,0,,No cure, you know.
+Dialogue: 0,0:08:33.97,0:08:36.06,Default,,0,0,0,,The name! Now!
+Dialogue: 0,0:08:36.10,0:08:38.31,Default,,0,0,0,,Okay, okay,
+Dialogue: 0,0:08:38.35,0:08:41.27,Default,,0,0,0,,Matt Hagen,
+Dialogue: 0,0:08:43.36,0:08:45.20,Default,,0,0,0,,It's the truth, I swear.
+Dialogue: 0,0:08:45.23,0:08:46.69,Default,,0,0,0,,Then how did he fool Fox?
+Dialogue: 0,0:08:46.73,0:08:50.40,Default,,0,0,0,,He's good, but no actor,
+Dialogue: 0,0:08:50.45,0:08:52.62,Default,,0,0,0,,I, I don't know.
+Dialogue: 0,0:08:55.20,0:08:56.62,Default,,0,0,0,,Oh, you're crazy.
+Dialogue: 0,0:08:56.66,0:08:59.25,Default,,0,0,0,,Last chance. Talk!
+Dialogue: 0,0:08:59.29,0:09:01.92,Default,,0,0,0,,Alright. He had something.
+Dialogue: 0,0:09:01.96,0:09:03.55,Default,,0,0,0,,Something nobody else had.
+Dialogue: 0,0:09:03.58,0:09:07.17,Default,,0,0,0,,- He could--
+Dialogue: 0,0:09:07.21,0:09:09.21,Default,,0,0,0,,But I'll take it from here.
+Dialogue: 0,0:09:14.26,0:09:15.47,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:18.10,0:09:20.48,Default,,0,0,0,,- This is my collar.
+Dialogue: 0,0:09:25.15,0:09:26.86,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:09:32.91,0:09:35.20,Default,,0,0,0,,- What in the name of--
+Dialogue: 0,0:09:37.16,0:09:39.16,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:09:45.79,0:09:47.92,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:09:50.42,0:09:51.92,Default,,0,0,0,,[door creaks]
+Dialogue: 0,0:10:00.60,0:10:02.06,Default,,0,0,0,,Relax, Germs.
+Dialogue: 0,0:10:02.10,0:10:04.89,Default,,0,0,0,,You won't have to hang around
+Dialogue: 0,0:10:08.53,0:10:10.91,Default,,0,0,0,,[muffled screaming]
+Dialogue: 0,0:10:22.21,0:10:25.21,Default,,0,0,0,,What in the name of heaven!
+Dialogue: 0,0:10:25.25,0:10:27.42,Default,,0,0,0,,[growls]
+Dialogue: 0,0:10:29.84,0:10:30.84,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:11.42,0:11:13.38,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:20.56,0:11:23.44,Default,,0,0,0,,[groans]
+Dialogue: 0,0:11:26.31,0:11:30.06,Default,,0,0,0,,All that shape-changing takes
+Dialogue: 0,0:11:30.11,0:11:32.15,Default,,0,0,0,,[siren wailing]
+Dialogue: 0,0:11:44.50,0:11:45.63,Default,,0,0,0,,splat
+Dialogue: 0,0:12:05.10,0:12:07.02,Default,,0,0,0,,[muffled sobbing]
+Dialogue: 0,0:12:07.06,0:12:08.48,Default,,0,0,0,,[siren wailing]
+Dialogue: 0,0:12:10.44,0:12:12.19,Default,,0,0,0,,[sobbing]
+Dialogue: 0,0:12:14.11,0:12:16.07,Default,,0,0,0,,Tomorrow,
+Dialogue: 0,0:12:16.11,0:12:19.03,Default,,0,0,0,,my guest will be pharmaceutical
+Dialogue: 0,0:12:19.07,0:12:21.20,Default,,0,0,0,,whose new product
+Dialogue: 0,0:12:21.24,0:12:23.41,Default,,0,0,0,,'even plastic surgery can't. '
+Dialogue: 0,0:12:25.95,0:12:28.33,Default,,0,0,0,,Not even the Batman
+Dialogue: 0,0:12:28.37,0:12:31.54,Default,,0,0,0,,And that means Daggett
+Dialogue: 0,0:12:31.59,0:12:33.13,Default,,0,0,0,,Matt, please.
+Dialogue: 0,0:12:33.17,0:12:35.13,Default,,0,0,0,,Y-y-you don't want to do
+Dialogue: 0,0:12:35.17,0:12:38.09,Default,,0,0,0,,Why don't you try
+Dialogue: 0,0:12:38.13,0:12:40.63,Default,,0,0,0,,[growls]
+Dialogue: 0,0:12:40.68,0:12:43.06,Default,,0,0,0,,I told you I don't need rest.
+Dialogue: 0,0:12:43.10,0:12:44.27,Default,,0,0,0,,I don't need food.
+Dialogue: 0,0:12:44.31,0:12:47.23,Default,,0,0,0,,And I don't need you!
+Dialogue: 0,0:12:47.27,0:12:48.31,Default,,0,0,0,,[groans]
+Dialogue: 0,0:12:53.27,0:12:54.31,Default,,0,0,0,,[groans]
+Dialogue: 0,0:13:08.04,0:13:10.92,Default,,0,0,0,,I've acquired the Matt Hagen
+Dialogue: 0,0:13:10.96,0:13:13.21,Default,,0,0,0,,Good, because now I'm sure
+Dialogue: 0,0:13:13.25,0:13:15.50,Default,,0,0,0,,that that thing I fought
+Dialogue: 0,0:13:15.55,0:13:17.76,Default,,0,0,0,,His condition is apparently
+Dialogue: 0,0:13:17.80,0:13:21.26,Default,,0,0,0,,of an experiment
+Dialogue: 0,0:13:21.30,0:13:23.43,Default,,0,0,0,,Hagen apparently transforms
+Dialogue: 0,0:13:23.47,0:13:25.18,Default,,0,0,0,,unconsciously sometimes
+Dialogue: 0,0:13:25.22,0:13:27.51,Default,,0,0,0,,like a reflex action.
+Dialogue: 0,0:13:34.02,0:13:36.19,Default,,0,0,0,,[applause]
+Dialogue: 0,0:13:45.70,0:13:48.12,Default,,0,0,0,,(woman on TV)
+Dialogue: 0,0:13:48.16,0:13:50.91,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:13:50.96,0:13:54.38,Default,,0,0,0,,If you watch the monitors,
+Dialogue: 0,0:13:54.42,0:13:56.17,Default,,0,0,0,,you can smooth away wrinkles
+Dialogue: 0,0:13:56.21,0:13:58.51,Default,,0,0,0,,'reshape imperfections'
+Dialogue: 0,0:13:58.55,0:14:01.14,Default,,0,0,0,,'literally, remake your face'
+Dialogue: 0,0:14:01.17,0:14:03.34,Default,,0,0,0,,however you choose.
+Dialogue: 0,0:14:04.01,0:14:05.64,Default,,0,0,0,,Oh, that's great.
+Dialogue: 0,0:14:08.35,0:14:10.39,Default,,0,0,0,,[wheel whirring]
+Dialogue: 0,0:14:12.27,0:14:13.85,Default,,0,0,0,,Amazing stuff, Rolly.
+Dialogue: 0,0:14:13.89,0:14:16.98,Default,,0,0,0,,I see we have some questions
+Dialogue: 0,0:14:17.02,0:14:20.69,Default,,0,0,0,,I'd like to ask Mr. Daggett
+Dialogue: 0,0:14:20.74,0:14:22.41,Default,,0,0,0,,I hear he's selling Renuyu
+Dialogue: 0,0:14:22.45,0:14:25.29,Default,,0,0,0,,through direct marketing
+Dialogue: 0,0:14:25.32,0:14:27.95,Default,,0,0,0,,'due to it's harmful
+Dialogue: 0,0:14:27.99,0:14:32.37,Default,,0,0,0,,Well, that's, uh, uh,
+Dialogue: 0,0:14:32.41,0:14:34.71,Default,,0,0,0,,What about
+Dialogue: 0,0:14:34.75,0:14:36.84,Default,,0,0,0,,of Renuyu, Mr. Daggett?
+Dialogue: 0,0:14:36.88,0:14:38.51,Default,,0,0,0,,How once you're hooked on it
+Dialogue: 0,0:14:38.55,0:14:42.43,Default,,0,0,0,,you can't stop using it
+Dialogue: 0,0:14:42.47,0:14:44.22,Default,,0,0,0,,No, I mean...
+Dialogue: 0,0:14:44.26,0:14:46.35,Default,,0,0,0,,...that's just not so.
+Dialogue: 0,0:14:49.51,0:14:53.76,Default,,0,0,0,,Why don't show them what
+Dialogue: 0,0:14:53.81,0:14:57.69,Default,,0,0,0,,Why don't you
+Dialogue: 0,0:14:57.73,0:14:58.94,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:14:58.98,0:15:01.07,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:15:16.00,0:15:18.13,Default,,0,0,0,,[growls]
+Dialogue: 0,0:15:24.63,0:15:25.76,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:44.86,0:15:46.24,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:50.66,0:15:52.08,Default,,0,0,0,,[gunshot]
+Dialogue: 0,0:15:57.67,0:15:59.00,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:59.04,0:16:00.21,Default,,0,0,0,,thud
+Dialogue: 0,0:16:11.47,0:16:12.47,Default,,0,0,0,,[groans]
+Dialogue: 0,0:16:16.39,0:16:17.39,Default,,0,0,0,,You again.
+Dialogue: 0,0:16:17.44,0:16:20.15,Default,,0,0,0,,Hagen, listen to me.
+Dialogue: 0,0:16:20.19,0:16:21.32,Default,,0,0,0,,There is no Hagen.
+Dialogue: 0,0:16:21.36,0:16:25.07,Default,,0,0,0,,It's only me now, Clayface.
+Dialogue: 0,0:16:25.11,0:16:26.28,Default,,0,0,0,,bam
+Dialogue: 0,0:16:29.91,0:16:32.00,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:16:43.84,0:16:45.13,Default,,0,0,0,,[growling]
+Dialogue: 0,0:16:50.09,0:16:51.13,Default,,0,0,0,,bam
+Dialogue: 0,0:17:05.90,0:17:07.99,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:15.03,0:17:16.07,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:17.37,0:17:19.04,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:17:20.67,0:17:25.09,Default,,0,0,0,,See, I figured out how to manage
+Dialogue: 0,0:17:25.13,0:17:27.22,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:17:30.55,0:17:31.80,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:36.47,0:17:37.97,Default,,0,0,0,,[groans]
+Dialogue: 0,0:17:45.40,0:17:46.48,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:49.78,0:17:51.95,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:18:01.79,0:18:03.17,Default,,0,0,0,,[panting]
+Dialogue: 0,0:18:03.21,0:18:04.34,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:17.43,0:18:18.85,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:20.81,0:18:22.27,Default,,0,0,0,,[static]
+Dialogue: 0,0:18:31.40,0:18:34.24,Default,,0,0,0,,What are you doing? Stop it!
+Dialogue: 0,0:18:34.28,0:18:35.87,Default,,0,0,0,,Look at them, Hagen.
+Dialogue: 0,0:18:35.91,0:18:38.29,Default,,0,0,0,,Look at what you used to be.
+Dialogue: 0,0:18:38.70,0:18:40.95,Default,,0,0,0,,No. No.
+Dialogue: 0,0:18:41.00,0:18:42.46,Default,,0,0,0,,Turn them off.
+Dialogue: 0,0:18:42.50,0:18:44.80,Default,,0,0,0,,You can play
+Dialogue: 0,0:18:44.83,0:18:47.12,Default,,0,0,0,,Let me help you find a cure.
+Dialogue: 0,0:18:47.17,0:18:49.59,Default,,0,0,0,,No! Hagen's gone!
+Dialogue: 0,0:18:49.63,0:18:51.88,Default,,0,0,0,,Make him stop haunting me!
+Dialogue: 0,0:18:54.51,0:18:56.60,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:04.27,0:19:06.52,Default,,0,0,0,,Stop it, stop it. Turn them off.
+Dialogue: 0,0:19:06.56,0:19:08.94,Default,,0,0,0,,I can't control it.
+Dialogue: 0,0:19:08.98,0:19:10.36,Default,,0,0,0,,Not all at once.
+Dialogue: 0,0:19:10.40,0:19:11.90,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:19:19.20,0:19:20.74,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:21.04,0:19:22.21,Default,,0,0,0,,'Stop!'
+Dialogue: 0,0:19:23.08,0:19:24.75,Default,,0,0,0,,[monitor whizzing]
+Dialogue: 0,0:19:24.79,0:19:26.33,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:28.29,0:19:30.13,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:35.68,0:19:37.77,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:42.14,0:19:43.68,Default,,0,0,0,,Mother of mercy!
+Dialogue: 0,0:19:43.72,0:19:45.89,Default,,0,0,0,,'It looks
+Dialogue: 0,0:19:46.85,0:19:48.98,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:54.11,0:19:55.44,Default,,0,0,0,,[glass shatters]
+Dialogue: 0,0:19:55.49,0:19:57.58,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:20:07.00,0:20:10.67,Default,,0,0,0,,You know what I'd have given
+Dialogue: 0,0:20:10.71,0:20:14.63,Default,,0,0,0,,Too bad I won't get
+Dialogue: 0,0:20:14.67,0:20:16.17,Default,,0,0,0,,[groans]
+Dialogue: 0,0:20:24.35,0:20:25.89,Default,,0,0,0,,I'm just glad to know it wasn't
+Dialogue: 0,0:20:25.93,0:20:27.64,Default,,0,0,0,,really Bruce Wayne
+Dialogue: 0,0:20:27.69,0:20:29.48,Default,,0,0,0,,Thank you, Mr. Fox.
+Dialogue: 0,0:20:29.52,0:20:32.61,Default,,0,0,0,,All charges against Wayne
+Dialogue: 0,0:20:32.65,0:20:35.65,Default,,0,0,0,,And Roland Daggett
+Dialogue: 0,0:20:40.78,0:20:41.99,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:20:42.03,0:20:43.74,Default,,0,0,0,,(Alfred)
+Dialogue: 0,0:20:43.78,0:20:46.91,Default,,0,0,0,,I should think after all this,
+Dialogue: 0,0:20:46.95,0:20:49.16,Default,,0,0,0,,Look, a piece of clay
+Dialogue: 0,0:20:49.21,0:20:51.71,Default,,0,0,0,,when they took
+Dialogue: 0,0:20:51.75,0:20:53.29,Default,,0,0,0,,'Watch. '
+Dialogue: 0,0:21:00.09,0:21:02.38,Default,,0,0,0,,Electricity has no effect on it?
+Dialogue: 0,0:21:02.43,0:21:04.06,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:21:04.10,0:21:05.56,Default,,0,0,0,,{\i1}(Batman){\i0}
+Dialogue: 0,0:21:05.60,0:21:07.27,Default,,0,0,0,,{\i1}if the body they took{\i0}
+Dialogue: 0,0:21:07.31,0:21:09.44,Default,,0,0,0,,{\i1}was only a shell. {\i0}
+Dialogue: 0,0:21:10.90,0:21:12.40,Default,,0,0,0,,{\i1}Don't forget. {\i0}
+Dialogue: 0,0:21:12.44,0:21:15.40,Default,,0,0,0,,{\i1}First and foremost, {\i0}
+Dialogue: 0,0:21:15.44,0:21:17.28,Default,,0,0,0,,{\i1}He said it himself, Alfred. {\i0}
+Dialogue: 0,0:21:17.32,0:21:18.78,Default,,0,0,0,,{\i1}He called it a scene. {\i0}
+Dialogue: 0,0:21:18.82,0:21:22.12,Default,,0,0,0,,{\i1}Maybe the greatest scene{\i0}
+Dialogue: 0,0:21:22.16,0:21:24.29,Default,,0,0,0,,See you around, Matt.
+Dialogue: 0,0:21:26.49,0:21:30.66,Default,,0,0,0,,{\i1}A death scene so real, {\i0}
+Dialogue: 0,0:21:30.71,0:21:32.80,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:21:40.67,0:21:42.71,Default,,0,0,0,,[Hagen laughing]
+Dialogue: 0,0:21:49.93,0:21:51.47,Default,,0,0,0,,[theme music]
